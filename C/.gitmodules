@@ -1,0 +1,3 @@
+[submodule "submodules/tlfloat"]
+	path = C/submodules/tlfloat
+	url = https://github.com/WolframStudios/tlfloat-varients.git
